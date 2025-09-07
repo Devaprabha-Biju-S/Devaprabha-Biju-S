@@ -34,12 +34,6 @@ A passionate **Electrical & Computer Engineering student**, exploring the worlds
 
 ---
 
-## 📊 GitHub Stats
-![Devaprabha's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourGitHubUsername&layout=compact&theme=tokyonight)  
-
----
-
 ## 🌐 Connect with Me
 - LinkedIn: [Devaprabha Biju S](https://www.linkedin.com/in/YourLinkedIn/)
 - Mail: devaprabhabijus81@gmail.com
